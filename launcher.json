@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "download_url": "https://github.com/serzion/Exodus-Updates/releases/latest/download/Exodus2.exe",
-  "sha256": "38733ac9525100154d8c2d149ef0ba8bd321abca5b64cd45fa09f608a6765585",
+  "sha256": "6738e549c3a21040e822a413fbf36bb6a2484d4e5ee719729870e2dcfa4a9dec",
   "server_status": "online",
   "server_status_text": "Sunucu Aktif",
   "announcements": [
@@ -19,6 +19,15 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "1.0.11",
+      "date": "10.12.2026",
+      "items": [
+        "Pet tüm evrenlere dahil edildi .",
+        "performans güncellemelri ve dosyalama sistmeinde değişiklik .",
+        "Arayüz değişiklikleri ."
+      ]
+    },
     {
       "version": "1.0.10",
       "date": "25.11.2026",
