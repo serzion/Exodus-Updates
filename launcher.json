@@ -1,7 +1,7 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "download_url": "https://github.com/serzion/Exodus-Updates/releases/latest/download/Exodus2.exe",
-  "sha256": "6738e549c3a21040e822a413fbf36bb6a2484d4e5ee719729870e2dcfa4a9dec",
+  "sha256": "f79a0d84e0d95cd11b780525c455329c6a46831cbf8eb7a736cf97b16fbefb94",
   "server_status": "online",
   "server_status_text": "Sunucu Aktif",
   "announcements": [
@@ -19,6 +19,25 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "1.0.12",
+      "date": "13.12.2026",
+      "items": [
+        "🆕 Yeni İçerikler",
+        "Pet Sistemi: Ana evrene pet (evcil hayvan) özelliği eklendi.",
+        "✨ Grafik ve Görsel İyileştirmeler",
+        "Işık ve Lazer Yansımaları (3D Modu): Lazer atışlarına ve çevre elementlerine gerçekçi ışık yansımaları eklendi.",
+        "Genel Grafik Düzenlemeleri: Oyun içi görsellerde çeşitli iyileştirmeler ve düzeltmeler yapıldı.",
+        "⚡ Performans ve Optimizasyon",
+        "3D Modu Optimizasyonu: Daha akıcı bir oyun deneyimi için 3D modunda kapsamlı performans iyileştirmeleri yapıldı.",
+        "Genel Optimizasyon: Oyun genelinde kare hızını (FPS) ve sistem kararlılığını artırmaya yönelik düzenlemeler uygulandı.",
+        "🛠️ Hata Düzeltmeleri",
+        "Lonca Savaşı Görünürlük Sorunu: Lonca savaşına katılan oyuncuların kademede birbirini görememesi hatası giderildi.",
+        "Oyuncu Aksiyon Sistemi: Diğer oyuncuların aksiyon ve etkileşim sistemlerindeki hatalar düzeltildi.",
+        "NPC İyileştirmeleri: Bazı NPC'lerde (oyuncu olmayan karakterler) tespit edilen hatalar giderildi.",
+        "Arayüz Hataları (2D Modu): 2D modunda yaşanan arayüz (UI) sorunları çözüldü."
+      ]
+    },
     {
       "version": "1.0.11",
       "date": "10.12.2026",
