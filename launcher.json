@@ -1,7 +1,7 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "download_url": "https://github.com/serzion/Exodus-Updates/releases/latest/download/Exodus2.exe",
-  "sha256": "f79a0d84e0d95cd11b780525c455329c6a46831cbf8eb7a736cf97b16fbefb94",
+  "sha256": "451ef49e920fc150d806d8e15de9d5c0951c6effdec7af6ccd2b6f0e4886a613",
   "server_status": "online",
   "server_status_text": "Sunucu Aktif",
   "announcements": [
@@ -19,6 +19,14 @@
     }
   ],
   "patch_notes": [
+    {
+      "version": "1.0.13",
+      "date": "22.12.2026",
+      "items": [
+        "2D tasarım güncellemeleri",
+        "Mobil arayüz geliştirmeleri"
+      ]
+    },
     {
       "version": "1.0.12",
       "date": "13.12.2026",
